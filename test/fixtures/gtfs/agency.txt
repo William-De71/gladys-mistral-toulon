@@ -1,0 +1,3 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang,agency_phone,agency_fare_url,agency_email,agency_sort_order
+1,Réseau Mistral,https://www.reseaumistral.com/,Europe/Paris,FR,04 94 03 87 03,,,0
+2,Téléphérique Faron,https://www.telepherique-faron.fr/,Europe/Paris,FR,04 94 92 68 25,,,0

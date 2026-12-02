@@ -1,0 +1,17 @@
+Gladys Mistral Toulon integration
+Copyright 2026 William Deren
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The timetable (GTFS), the real-time trip updates and the service alerts
+(GTFS-RT) come from the open data of the Réseau Mistral, the public transport
+of Métropole Toulon Provence Méditerranée (operated by RATP Dev), published on
+https://transport.data.gouv.fr/datasets/reseau-de-transport-urbain-de-la-metropole-toulon-provence-mediterranee
+under the Licence Ouverte / Open Licence 2.0 (Etalab):
+https://www.etalab.gouv.fr/licence-ouverte-open-licence/. Source: Réseau
+Mistral, Métropole Toulon Provence Méditerranée. The widgets show the source
+(Mistral) and the time of each reading. The files under test/fixtures are
+extracts of these data, kept under the same licence.
+
+This community integration is not affiliated with, endorsed or sponsored by
+the Réseau Mistral, RATP Dev or Métropole Toulon Provence Méditerranée.
